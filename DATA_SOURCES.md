@@ -9,7 +9,7 @@
 - Licence: CC BY-NC-ND 4.0 (non-commercial use only)
 - Geographic coverage: New South Wales (3,941 suburbs, 615 postcodes in the raw data)
 - Date range: contract dates from 1 January 2024 to 31 October 2025 (after cleaning)
-- Rows: 454,518 sales loaded (24 fields each); 299626 residential sales after cleaning
+- Rows: 454,518 sales loaded (24 fields each); 299,626 residential sales after cleaning
 
 ## Permitted use
 The licence allows non-commercial use only. On 10 November 2026 the NSW
