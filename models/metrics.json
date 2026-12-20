@@ -6,5 +6,6 @@
   "train_rows": 255039,
   "test_rows": 43244,
   "train_period": "2024-01 to 2025-07",
-  "test_period": "2025-08 to 2025-10"
+  "test_period": "2025-08 to 2025-10",
+  "note": "Scores are from a model trained on the train period only. The deployed model is refit on all data."
 }
