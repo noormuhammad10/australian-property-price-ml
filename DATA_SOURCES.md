@@ -17,6 +17,11 @@ Valuer General privacy and data team confirmed by email that using the data
 in this portfolio project is fine, as long as it is not commercialised. This
 project is educational, is not sold, and charges no one for access. The raw
 data is NOT redistributed in this repository. It is excluded by .gitignore.
+On 10 December 2026 the Value NSW privacy and data team also confirmed by
+email that hosting a free public demo that uses a model trained on this data,
+and showing summary charts on GitHub, is fine, provided the data itself is not
+published. This repository therefore contains no raw or derived sales data, only
+code, summary charts and the trained model used by the demo.
 
 ## Cleaning applied
 - Removed sales with no property ID or contract date
