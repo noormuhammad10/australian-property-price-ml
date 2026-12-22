@@ -66,10 +66,13 @@ if st.button("Estimate price", type="primary"):
         for w in soft_warnings(lookup, property_type, area_sqm):
             st.warning(w)
         pct = metrics["Median error (%)"] / 100
+        low = round(price * (1 - pct), -4)
+        high = round(price * (1 + pct), -4)
         st.subheader(f"Estimated price: ${price:,.0f}")
-        st.write(f"A typical range is about **${price * (1 - pct):,.0f} to "
-                 f"${price * (1 + pct):,.0f}**. Half of the model's test predictions "
-                 f"were within about {metrics['Median error (%)']:.0f}% of the actual price.")
+        # the backslash before each $ stops Streamlit treating the text between them as maths
+        st.write(f"A typical range is about **\\${low:,.0f} to \\${high:,.0f}**. "
+                 f"Half of the model's test predictions were within about "
+                 f"{metrics['Median error (%)']:.0f}% of the actual price.")
         st.caption(f"Based on market conditions up to {lookup['latest_month']}.")
 
 st.divider()
